@@ -1,0 +1,26 @@
+# Local config and secrets — never commit these
+.pc-visual-agent/
+config.json
+nodes.json
+*.lock
+*.token
+.env
+
+# Screenshots and captures may contain private screen contents
+*.jpg
+*.jpeg
+*.png
+screenshot*
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

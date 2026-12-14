@@ -1,0 +1,33 @@
+{
+  "nodes": [
+    {
+      "host": "node-a.example.ts.net",
+      "name": "node-a",
+      "port": 8765,
+      "roles": [
+        "gpu",
+        "render"
+      ],
+      "token_env": "PC_AGENT_TOKEN_NODE_A"
+    },
+    {
+      "host": "node-b.example.ts.net",
+      "name": "node-b",
+      "port": 8765,
+      "roles": [
+        "office",
+        "browser"
+      ],
+      "token_env": "PC_AGENT_TOKEN_NODE_B"
+    },
+    {
+      "host": "node-c.example.ts.net",
+      "name": "node-c",
+      "port": 8765,
+      "roles": [
+        "dedicated"
+      ],
+      "token_env": "PC_AGENT_TOKEN_NODE_C"
+    }
+  ]
+}

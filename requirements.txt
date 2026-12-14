@@ -1,0 +1,4 @@
+# Windows host dependencies (agent side only).
+# The client (client/pc_client.py) uses only the Python standard library.
+pyautogui>=0.9.54
+Pillow>=10.0
